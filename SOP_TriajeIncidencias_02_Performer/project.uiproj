@@ -1,0 +1,6 @@
+{
+  "Name": "SOP_TriajeIncidencias_02_Performer",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}

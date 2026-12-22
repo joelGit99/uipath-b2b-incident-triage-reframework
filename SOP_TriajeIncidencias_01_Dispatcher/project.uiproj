@@ -1,0 +1,6 @@
+{
+  "Name": "SOP_TriajeIncidencias_01_Dispatcher",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework",
+  "MainFile": "Main.xaml"
+}

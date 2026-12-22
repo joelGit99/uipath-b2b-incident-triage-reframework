@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Run RPA: SOP_TriajeIncidencias_02_Performer",
+      "activityId": "RunJob_1",
+      "resource": "process",
+      "key": "SOP_TriajeIncidencias_02_Performer",
+      "id": "processSOP_TriajeIncidencias_02_PerformerSOP_TriajeIncidencias_02_PerformerFalse",
+      "value": {
+        "name": {
+          "defaultValue": "SOP_TriajeIncidencias_02_Performer",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

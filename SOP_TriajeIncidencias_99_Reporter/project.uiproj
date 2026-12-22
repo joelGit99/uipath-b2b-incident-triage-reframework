@@ -1,0 +1,6 @@
+{
+  "Name": "SOP_TriajeIncidencias_99_Reporter",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

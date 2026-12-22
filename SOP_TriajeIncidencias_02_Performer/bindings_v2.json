@@ -1,0 +1,21 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Run RPA: SOP_TriajeIncidencias_99_Reporter",
+      "activityId": "RunJob_1",
+      "resource": "process",
+      "key": "SOP_TriajeIncidencias_99_Reporter",
+      "id": "processSOP_TriajeIncidencias_99_ReporterSOP_TriajeIncidencias_99_ReporterFalse",
+      "value": {
+        "name": {
+          "defaultValue": "SOP_TriajeIncidencias_99_Reporter",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}
